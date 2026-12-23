@@ -17,5 +17,32 @@ public class SucursalModel {
     @OneToMany(mappedBy = "sucursal")
     private List<VentaModel> ventas;
 
+    public SucursalModel() {
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getUbicacion() {
+        return ubicacion;
+    }
+
+    public void setUbicacion(String ubicacion) {
+        this.ubicacion = ubicacion;
+    }
+
+    public List<VentaModel> getVentas() {
+        return ventas;
+    }
+
+    public void setVentas(List<VentaModel> ventas) {
+        this.ventas = ventas;
+    }
+
     
 }
